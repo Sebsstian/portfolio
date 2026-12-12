@@ -1,0 +1,492 @@
+/* ============================================
+   Demo de app — pasos, teléfono y panel de código.
+   La pantalla del teléfono es clara a propósito:
+   imita una app de Power Apps, no la página.
+   ============================================ */
+
+.app-demo {
+  display: grid;
+  /* Explícita: una columna «auto» crece hasta el ancho máximo del teléfono. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+/* ---------- Pasos ---------- */
+.app-steps {
+  display: grid;
+  gap: 0.3rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-step {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.6rem;
+  width: 100%;
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  transition: background var(--duration-fast) ease, border-color var(--duration-fast) ease;
+}
+
+.app-step:hover { background: var(--color-bg-raised); }
+
+.app-step[aria-current="step"] {
+  background: var(--color-surface);
+  border-color: var(--color-accent-border);
+}
+
+.app-step-num {
+  padding-top: 0.15rem;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-text-faint);
+}
+
+.app-step[aria-current="step"] .app-step-num { color: var(--color-accent); }
+
+.app-step-copy { display: grid; gap: 0.1rem; }
+
+.app-step-title { font-weight: 600; }
+
+.app-step-desc { font-size: 12.5px; color: var(--color-text-faint); }
+
+/* ---------- Teléfono ---------- */
+.phone {
+  justify-self: center;
+  width: 100%;
+  max-width: 23rem;
+  padding: 10px;
+  background: #050608;
+  border: 1px solid var(--color-border);
+  border-radius: 2.6rem;
+  box-shadow:
+    0 30px 60px oklch(0% 0 0 / 0.5),
+    inset 0 0 0 1px oklch(100% 0 0 / 0.04);
+}
+
+.phone-screen {
+  --app-bg: #f4f5f7;
+  --app-card: #ffffff;
+  --app-ink: #15171a;
+  --app-ink-2: #5b6270;
+  --app-line: #e3e5e8;
+  --app-line-strong: #cfd3d9;
+  --app-primary: #1d4ed8;
+  --app-danger: #b3261e;
+  --app-good: #15803d;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: min(42rem, 86svh);
+  overflow: hidden;
+  color: var(--app-ink);
+  color-scheme: light;
+  background: var(--app-bg);
+  border-radius: 2rem;
+}
+
+.phone-screen :is(button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--app-primary);
+  outline-offset: 2px;
+}
+
+.app-statusbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.7rem 1.4rem 0.2rem;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.app-statusbar-note { font-weight: 500; color: var(--app-ink-2); }
+
+.app-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 3.1rem;
+  padding: 0.35rem 1rem 0.55rem;
+  background: var(--app-card);
+  border-bottom: 1px solid var(--app-line);
+}
+
+.app-back {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-left: -0.4rem;
+  font-size: 18px;
+  border-radius: 50%;
+}
+
+.app-back:hover { background: var(--app-bg); }
+
+.app-bar-title { font-size: 17px; font-weight: 650; }
+
+.app-body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Sin esto, la fila de filtros (un contenedor con scroll) se aplasta a 0. */
+.app-body > * { flex-shrink: 0; }
+
+.app-toast {
+  position: absolute;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  z-index: 2;
+  padding: 0.65rem 0.9rem;
+  font-size: 13px;
+  color: #fff;
+  background: var(--app-ink);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px oklch(0% 0 0 / 0.25);
+}
+
+.app-toast[data-tone="error"] { background: var(--app-danger); }
+
+/* ---------- Piezas de la app ---------- */
+.app-input {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  font: 15px var(--font-ui);
+  color: var(--app-ink);
+  background: var(--app-card);
+  border: 1px solid var(--app-line-strong);
+  border-radius: 10px;
+}
+
+textarea.app-input { resize: vertical; }
+
+.app-input[aria-invalid="true"] { border-color: var(--app-danger); }
+
+.app-chips {
+  display: flex;
+  gap: 0.35rem;
+  margin-inline: -1rem;
+  padding: 0 1rem 0.15rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.app-chips::-webkit-scrollbar { display: none; }
+
+.app-chip {
+  flex-shrink: 0;
+  min-height: 2rem;
+  padding: 0.3rem 0.8rem;
+  font-size: 13px;
+  white-space: nowrap;
+  background: var(--app-card);
+  border: 1px solid var(--app-line-strong);
+  border-radius: 999px;
+}
+
+.app-chip[aria-pressed="true"] {
+  color: #fff;
+  background: var(--app-ink);
+  border-color: var(--app-ink);
+}
+
+.app-list { display: grid; gap: 0.5rem; margin: 0; }
+
+.app-item {
+  display: grid;
+  gap: 0.2rem;
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  text-align: left;
+  background: var(--app-card);
+  border: 1px solid var(--app-line);
+  border-radius: 14px;
+  transition: border-color var(--duration-fast) ease;
+}
+
+.app-item:hover { border-color: var(--app-line-strong); }
+
+.app-item-title { font-size: 15px; font-weight: 600; line-height: 1.3; }
+
+.app-item-meta { font-size: 13px; color: var(--app-ink-2); }
+
+.app-item-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-top: 0.2rem;
+}
+
+.app-status { display: inline-flex; align-items: center; gap: 0.35rem; font-size: 12.5px; font-weight: 600; }
+.app-status-glyph { color: var(--app-primary); }
+.app-status--review .app-status-glyph { color: var(--app-ink-2); }
+.app-status--done .app-status-glyph { color: var(--app-good); }
+
+.app-score { font-size: 12.5px; color: var(--app-ink-2); font-variant-numeric: tabular-nums; }
+
+.app-empty { padding: 1.4rem 0.5rem; text-align: center; color: var(--app-ink-2); }
+
+.app-primary,
+.app-secondary {
+  min-height: 2.75rem;
+  padding: 0.65rem 1rem;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 12px;
+}
+
+.app-primary { color: #fff; background: var(--app-primary); }
+
+.app-primary:disabled {
+  color: var(--app-ink-2);
+  background: var(--app-line-strong);
+  cursor: not-allowed;
+}
+
+.app-secondary { color: var(--app-ink); border: 1px solid var(--app-line-strong); }
+
+.app-fab {
+  position: sticky;
+  bottom: 0;
+  align-self: flex-end;
+  margin-top: auto;
+  box-shadow: 0 8px 18px oklch(45% 0.2 264 / 0.35);
+}
+
+.app-form { display: grid; gap: 0.85rem; }
+
+.app-field { display: grid; gap: 0.35rem; }
+
+.app-field > label,
+.app-field > span { font-size: 13px; font-weight: 600; }
+
+.app-hint { font-size: 12px; color: var(--app-ink-2); }
+
+.app-error { font-size: 12px; font-weight: 500; color: var(--app-danger); }
+
+.app-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.app-actions > * { flex: 1 1 8rem; }
+
+.app-kicker { font-size: 12px; color: var(--app-ink-2); }
+
+.app-title { font-size: 18px; font-weight: 650; line-height: 1.25; }
+
+.app-scorebox,
+.app-real,
+.app-results > div {
+  background: var(--app-card);
+  border: 1px solid var(--app-line);
+  border-radius: 14px;
+}
+
+.app-scorebox { display: grid; gap: 0.4rem; padding: 0.85rem; }
+
+.app-scorebox-label { font-size: 12px; color: var(--app-ink-2); }
+
+.app-scorebox-value {
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-scorebox-value[data-pass="true"] { color: var(--app-good); }
+
+.app-meter {
+  position: relative;
+  height: 8px;
+  background: var(--app-line);
+  border-radius: 4px;
+}
+
+.app-meter-fill {
+  display: block;
+  height: 100%;
+  background: var(--app-primary);
+  border-radius: 4px;
+  transition: width var(--duration-normal) var(--ease-out-expo);
+}
+
+.app-meter-mark {
+  position: absolute;
+  top: -4px;
+  bottom: -4px;
+  width: 2px;
+  background: var(--app-ink);
+  translate: -1px 0;
+}
+
+.app-range {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0.3rem 0.75rem;
+}
+
+.app-range-head {
+  display: flex;
+  grid-column: 1 / -1;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.app-range-weight { font-weight: 500; color: var(--app-ink-2); }
+
+.app-range input { width: 100%; accent-color: var(--app-primary); }
+
+.app-range-value { min-width: 2.5ch; font-weight: 700; text-align: right; font-variant-numeric: tabular-nums; }
+
+.app-results {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem;
+  margin: 0;
+}
+
+.app-results > div { padding: 0.65rem 0.75rem; }
+
+.app-results dt { font-size: 12px; color: var(--app-ink-2); }
+
+.app-results dd {
+  margin: 0.1rem 0 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.app-real { display: grid; gap: 0.5rem; padding: 0.85rem; }
+
+.app-subhead {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--app-ink-2);
+}
+
+.app-deviation { font-size: 13px; color: var(--app-ink-2); }
+
+.app-track { display: grid; margin: 0; padding: 0; list-style: none; }
+
+.app-track-step {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0 0 1rem 1.6rem;
+}
+
+.app-track-step::before {
+  content: "";
+  position: absolute;
+  top: 0.2rem;
+  left: 0;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--app-line-strong);
+  border-radius: 50%;
+  background: var(--app-card);
+}
+
+.app-track-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 1.05rem;
+  bottom: 0.1rem;
+  left: 5px;
+  width: 2px;
+  background: var(--app-line);
+}
+
+.app-track-step.is-done::before { background: var(--app-good); border-color: var(--app-good); }
+.app-track-step.is-done::after { background: var(--app-good); }
+.app-track-step.is-current::before { border-color: var(--app-primary); box-shadow: 0 0 0 3px oklch(45% 0.2 264 / 0.18); }
+.app-track-step.is-pending { color: var(--app-ink-2); }
+
+.app-track-name { font-size: 14px; font-weight: 600; }
+.app-track-step.is-pending .app-track-name { font-weight: 500; }
+
+.app-track-time { font-size: 12px; color: var(--app-ink-2); font-variant-numeric: tabular-nums; }
+
+.app-log { display: grid; gap: 0.45rem; margin: 0; }
+
+.app-log li { display: flex; gap: 0.6rem; font-size: 13px; }
+
+.app-log-time { flex-shrink: 0; min-width: 2.8rem; color: var(--app-ink-2); font-variant-numeric: tabular-nums; }
+
+/* ---------- Panel de código ---------- */
+.app-code {
+  min-width: 0;
+  padding: 0.9rem;
+  background: var(--color-bg-raised);
+  border: 1px solid var(--color-border-soft);
+  border-radius: var(--radius-lg);
+}
+
+.app-code-label {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.2rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-faint);
+}
+
+.app-code-kind { letter-spacing: 0.04em; text-transform: none; color: var(--color-accent); }
+
+.app-code .code { white-space: pre-wrap; overflow-wrap: anywhere; }
+
+/* ---------- Composición según el ancho del escenario ---------- */
+@container stage (max-width: 39.99rem) {
+  .app-steps {
+    display: flex;
+    gap: 0.4rem;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    scrollbar-width: thin;
+  }
+
+  .app-steps li { flex: 0 0 auto; scroll-snap-align: start; }
+  .app-step { width: auto; border-color: var(--color-border-soft); }
+  .app-step-desc { display: none; }
+}
+
+@container stage (min-width: 40rem) and (max-width: 59.99rem) {
+  .app-demo { grid-template-columns: minmax(0, 23rem) minmax(0, 1fr); }
+  .app-steps { grid-column: 1 / -1; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .app-step { grid-template-columns: 1fr; gap: 0.2rem; height: 100%; }
+  .app-step-desc { display: none; }
+}
+
+@container stage (min-width: 60rem) {
+  .app-demo { grid-template-columns: minmax(13rem, 16rem) 23rem minmax(0, 1fr); }
+  .app-code { position: sticky; top: 6rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app-step,
+  .app-item,
+  .app-meter-fill { transition: none; }
+}

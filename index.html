@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sebastián Saavedra — Ingeniería Civil Industrial</title>
-  <meta name="description" content="Sebastián Nicolás Saavedra González. Ingeniería Civil Industrial (UCSC), memorista en Excelencia Operacional de Viña Concha y Toro. Automatización low-code con Power Platform, mejora continua y análisis de datos." />
+  <meta name="description" content="Sebastián Nicolás Saavedra González. Ingeniería Civil Industrial (UCSC), memorista en Excelencia Operacional de Viña Concha y Toro. Tableros en Power BI, apps en Power Apps, automatización con Power Automate e IA y modelos 3D, con demos interactivas." />
   <meta property="og:title" content="Sebastián Saavedra — Ingeniería Civil Industrial" />
-  <meta property="og:description" content="Automatización de procesos con Power Platform, mejora continua y análisis de datos. Memorista en Excelencia Operacional de Viña Concha y Toro." />
+  <meta property="og:description" content="Tableros en Power BI, apps en Power Apps, automatización con IA y modelos 3D. Demos interactivas con datos ficticios." />
   <meta property="og:type" content="profile" />
   <meta property="og:locale" content="es_CL" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -15,10 +15,14 @@
   <link rel="preload" as="image" href="img/hero-atmosphere.webp" fetchpriority="high" />
   <!-- ?v= obligatorio: una versión anterior se sirvió con Cache-Control
        immutable a un año. Subir el número en cada cambio de CSS o JS. -->
-  <link rel="stylesheet" href="css/tokens.css?v=6" />
-  <link rel="stylesheet" href="css/base.css?v=6" />
-  <link rel="stylesheet" href="css/layout.css?v=6" />
-  <link rel="stylesheet" href="css/components.css?v=6" />
+  <link rel="stylesheet" href="css/tokens.css?v=7" />
+  <link rel="stylesheet" href="css/base.css?v=7" />
+  <link rel="stylesheet" href="css/layout.css?v=7" />
+  <link rel="stylesheet" href="css/components.css?v=7" />
+  <link rel="stylesheet" href="css/demos.css?v=7" />
+  <link rel="stylesheet" href="css/demo-dashboard.css?v=7" />
+  <link rel="stylesheet" href="css/demo-app.css?v=7" />
+  <link rel="stylesheet" href="css/demo-scene.css?v=7" />
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">Saltar al contenido</a>
@@ -32,6 +36,7 @@
       <div class="header-right">
         <nav class="main-nav" aria-label="Navegación principal">
           <ul>
+            <li><a href="#demos" data-i18n="nav.demos">Demos</a></li>
             <li><a href="#experiencia" data-i18n="nav.exp">Experiencia</a></li>
             <li><a href="#proyectos" data-i18n="nav.projects">Proyectos</a></li>
             <li><a href="#educacion" data-i18n="nav.edu">Educación</a></li>
@@ -57,14 +62,14 @@
       <div class="wrap hero-grid">
         <div>
           <h1 id="hero-heading">Sebastián Saavedra</h1>
-          <p class="hero-role" data-i18n="hero.role">Ingeniero Civil Industrial</p>
+          <p class="hero-role" data-i18n="hero.role">Ingeniería Civil Industrial · último año</p>
           <p class="hero-tagline" data-i18n="hero.tagline">
-            Convierto procesos manuales en soluciones que se miden solas. Me interesa
-            entender por qué existe cada paso antes de automatizarlo.
+            Construyo tableros en Power BI, apps en Power Apps, automatizaciones con IA y
+            modelos 3D para decidir layouts. Antes de automatizar un paso, entiendo por qué existe.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#contacto" data-i18n="hero.cta">Hablemos</a>
-            <a class="btn" href="#proyectos" data-i18n="hero.cta2">Ver proyectos</a>
+            <a class="btn btn-primary" href="#demos" data-i18n="hero.ctaDemos">Ver demos</a>
+            <a class="btn" href="#contacto" data-i18n="hero.cta">Hablemos</a>
             <a class="btn" href="https://www.linkedin.com/in/sebastian-saavedra-gonz%C3%A1lez-b7bb00267" target="_blank" rel="noopener">LinkedIn</a>
           </div>
         </div>
@@ -80,10 +85,11 @@
           <div class="aside-block">
             <span class="label" data-i18n="hero.stackNow">Stack actual</span>
             <div class="tags">
+              <span class="tag is-key">Power BI</span>
               <span class="tag is-key">Power Apps</span>
               <span class="tag is-key">Power Automate</span>
-              <span class="tag is-key">Power BI</span>
-              <span class="tag">SharePoint</span>
+              <span class="tag">Dataverse</span>
+              <span class="tag">Python</span>
               <span class="tag">SAP</span>
               <span class="tag">Excel</span>
             </div>
@@ -97,6 +103,31 @@
           </div>
         </aside>
       </div>
+      <nav class="wrap hero-index" aria-label="Demos interactivas">
+        <ol>
+          <li>
+            <a href="#demo-tablero">
+              <span class="hero-index-num">01</span>
+              <span class="hero-index-title" data-i18n="index.dash">Tableros</span>
+              <span class="hero-index-desc" data-i18n="index.dashDesc">People Analytics · Power BI</span>
+            </a>
+          </li>
+          <li>
+            <a href="#demo-app">
+              <span class="hero-index-num">02</span>
+              <span class="hero-index-title" data-i18n="index.app">Apps</span>
+              <span class="hero-index-desc" data-i18n="index.appDesc">Power Apps · Power Automate</span>
+            </a>
+          </li>
+          <li>
+            <a href="#demo-3d">
+              <span class="hero-index-num">03</span>
+              <span class="hero-index-title" data-i18n="index.model">Modelos 3D</span>
+              <span class="hero-index-desc" data-i18n="index.modelDesc">Oficina interactiva · three.js</span>
+            </a>
+          </li>
+        </ol>
+      </nav>
     </section>
 
     <!-- ================= MARQUESINA ================= -->
@@ -120,6 +151,99 @@
       </div>
     </section>
 
+    <!-- ================= DEMOS ================= -->
+    <section class="section demos" id="demos" aria-labelledby="demos-heading">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="label" id="demos-heading" data-i18n="demos.label">Demos interactivas</span>
+          <p class="section-lead" data-i18n="demos.lead">Diseñé estos tres ejercicios para el portafolio con datos y reglas ficticias. Puedes probarlos en el navegador.</p>
+        </div>
+      </div>
+
+      <article class="exhibit" id="demo-tablero" aria-labelledby="demo1-title">
+        <div class="wrap exhibit-head reveal">
+          <p class="exhibit-num" aria-hidden="true">01</p>
+          <div>
+            <h3 class="exhibit-title" id="demo1-title" data-i18n="demo1.title">Tablero de People Analytics</h3>
+            <p class="exhibit-dek" data-i18n="demo1.dek">Explora indicadores de personas en el resumen ejecutivo. Filtra por área o período, revisa el detalle de inducción y consulta cómo se calculan las medidas en DAX.</p>
+            <dl class="exhibit-spec">
+              <div><dt data-i18n="spec.work">En el trabajo</dt><dd>Power BI · DAX · Power Query</dd></div>
+              <div><dt data-i18n="spec.here">Aquí</dt><dd data-i18n="demo1.here">SVG y JavaScript, sin librerías</dd></div>
+              <div><dt data-i18n="spec.data">Datos</dt><dd data-i18n="spec.fictional">Ficticios</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="exhibit-stage">
+          <div class="demo-mount" data-demo="dashboard">
+            <p class="demo-placeholder" data-i18n="demo.loading">Cargando la demo interactiva…</p>
+          </div>
+        </div>
+        <div class="wrap exhibit-notes">
+          <p class="label" data-i18n="demo.look">Qué mirar</p>
+          <ol>
+            <li data-i18n="demo1.n1">Filtra por un área: el resto queda en gris y la línea la compara con el total de la empresa.</li>
+            <li data-i18n="demo1.n2">En «Inducción», la regla que marca a quién hacer seguimiento está escrita junto a la tabla, no escondida en una medida.</li>
+            <li data-i18n="demo1.n3">Cada gráfico tiene su vista de tabla y se recorre con teclado: el mismo dato, accesible y copiable.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="exhibit" id="demo-app" aria-labelledby="demo2-title">
+        <div class="wrap exhibit-head reveal">
+          <p class="exhibit-num" aria-hidden="true">02</p>
+          <div>
+            <h3 class="exhibit-title" id="demo2-title" data-i18n="demo2.title">App de ideas de mejora</h3>
+            <p class="exhibit-dek" data-i18n="demo2.dek">Envía una idea, evalúala con una rúbrica de ejemplo y sigue su avance. Cada pantalla muestra una fórmula de Power Fx o un flujo de Power Automate que ilustra el paso. Los avisos son simulados.</p>
+            <dl class="exhibit-spec">
+              <div><dt data-i18n="spec.work">En el trabajo</dt><dd>Power Apps · Power Automate · Dataverse</dd></div>
+              <div><dt data-i18n="spec.here">Aquí</dt><dd data-i18n="demo2.here">JavaScript, sin librerías</dd></div>
+              <div><dt data-i18n="spec.data">Datos</dt><dd data-i18n="spec.fictional">Ficticios</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="exhibit-stage">
+          <div class="demo-mount" data-demo="app">
+            <p class="demo-placeholder" data-i18n="demo.loading">Cargando la demo interactiva…</p>
+          </div>
+        </div>
+        <div class="wrap exhibit-notes">
+          <p class="label" data-i18n="demo.look">Qué mirar</p>
+          <ol>
+            <li data-i18n="demo2.n1">Envía el formulario vacío: la validación explica qué falta, campo por campo.</li>
+            <li data-i18n="demo2.n2">Ajusta los criterios y observa cuándo el puntaje permite aprobar la idea.</li>
+            <li data-i18n="demo2.n3">El ahorro se registra dos veces: el estimado al aprobar y el real al implementar, en horas-hombre y en pesos.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="exhibit" id="demo-3d" aria-labelledby="demo3-title">
+        <div class="wrap exhibit-head reveal">
+          <p class="exhibit-num" aria-hidden="true">03</p>
+          <div>
+            <h3 class="exhibit-title" id="demo3-title" data-i18n="demo3.title">Una oficina en 3D</h3>
+            <p class="exhibit-dek" data-i18n="demo3.dek">Diseñé una oficina ficticia para comparar dos distribuciones de equipos. ¿Qué cambia cuando quienes colaboran más a menudo trabajan más cerca?</p>
+            <dl class="exhibit-spec">
+              <div><dt data-i18n="spec.here">Aquí</dt><dd data-i18n="demo3.here">three.js (WebGL)</dd></div>
+              <div><dt data-i18n="spec.data">Datos</dt><dd data-i18n="spec.fictional">Ficticios</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="exhibit-stage">
+          <div class="demo-mount" data-demo="scene">
+            <p class="demo-placeholder" data-i18n="demo.loading">Cargando la demo interactiva…</p>
+          </div>
+        </div>
+        <div class="wrap exhibit-notes">
+          <p class="label" data-i18n="demo.look">Qué mirar</p>
+          <ol>
+            <li data-i18n="demo3.n1">Alterna entre las distribuciones A y B y compara la ubicación de cada equipo.</li>
+            <li data-i18n="demo3.n2">Gira el modelo para explorar el espacio o usa la vista en planta para comparar distancias.</li>
+            <li data-i18n="demo3.n3">La distancia media ponderada da más peso a los trayectos entre equipos que interactúan con mayor frecuencia.</li>
+          </ol>
+        </div>
+      </article>
+    </section>
+
     <!-- ================= EXPERIENCIA ================= -->
     <section class="section" id="experiencia" aria-labelledby="exp-heading">
       <div class="wrap">
@@ -132,21 +256,24 @@
             <h3><span data-i18n="exp.cyt.title">Práctica y Memoria de Título</span> <span class="at">· Viña Concha y Toro</span></h3>
             <p class="entry-role" data-i18n="exp.cyt.role">Gerencia de Excelencia Operacional y Procesos Corporativos</p>
             <ul class="entry-list">
-              <li data-i18n="exp.cyt.b1">Automatización de procesos manuales con el ecosistema <strong>Power Platform</strong> (Power Apps, Power Automate, Power BI y SharePoint), midiendo el impacto en horas-hombre liberadas.</li>
-              <li data-i18n="exp.cyt.b2">Responsable funcional y técnico de una solución corporativa de <strong>órdenes de pago y acuerdos comerciales</strong>: estabilización de la aplicación, corrección de los flujos de aprobación, gobernanza de conexiones con cuenta de servicio y traspaso a TI con respaldo, evidencia y plan de UAT.</li>
-              <li data-i18n="exp.cyt.b3">Diseño de una <strong>plataforma de visualización en Power BI</strong> para el seguimiento de la inducción de nuevos ingresos, con modelo de datos propio y control de acceso por usuario.</li>
-              <li data-i18n="exp.cyt.b4">Levantamiento de procesos AS-IS, especificación de requerimientos y propuestas por fases, definiendo desde el diseño el dueño del proceso, el SLA y los indicadores.</li>
-              <li data-i18n="exp.cyt.b5"><strong>Capacitación interna en IA aplicada</strong>: preparé y dicté una charla para el área sobre uso responsable, manejo de datos corporativos y la diferencia entre asistentes y agentes.</li>
+              <li data-i18n="exp.cyt.b1">Construí <strong>tableros de inducción en Power BI</strong> para el área de Personas. Acordé con el equipo cómo medir el avance y documenté los indicadores.</li>
+              <li data-i18n="exp.cyt.b2">Diseñé y construí una <strong>app de ideas de mejora</strong> con Power Apps y Power Automate: postulación, evaluación con rúbrica, avisos automáticos y ahorros estimados y reales en horas-hombre y pesos.</li>
+              <li data-i18n="exp.cyt.b3">Analicé consultas a un <strong>asistente de IA</strong> para identificar temas frecuentes y tendencias de uso.</li>
+              <li data-i18n="exp.cyt.b4">Automaticé la consolidación de planillas y la generación de <strong>informes de control financiero</strong> con Power Query, Power Automate y Power BI.</li>
+              <li data-i18n="exp.cyt.b5">Propuse una <strong>plantilla de informes en Power BI</strong>, estabilicé una app de aprobación integrada con SAP y desarrollé una app de registro operativo con Dataverse.</li>
+              <li data-i18n="exp.cyt.b6">Dicté una <strong>sesión práctica de IA generativa</strong> sobre el uso responsable de datos corporativos.</li>
             </ul>
             <div class="tags">
+              <span class="tag is-key">Power BI</span>
               <span class="tag is-key">Power Apps</span>
               <span class="tag is-key">Power Automate</span>
-              <span class="tag is-key">Power BI</span>
+              <span class="tag">Dataverse</span>
               <span class="tag">SharePoint</span>
-              <span class="tag">SAP VIM</span>
-              <span class="tag">Copilot Studio</span>
+              <span class="tag">SAP</span>
               <span class="tag">Office Scripts</span>
               <span class="tag">Power Query</span>
+              <span class="tag">Copilot Studio</span>
+              <span class="tag">Python</span>
             </div>
           </article>
 
@@ -155,13 +282,15 @@
             <h3><span data-i18n="exp.ponsse.title">Práctica en Recursos Humanos</span> <span class="at">· Ponsse Uruguay</span></h3>
             <p class="entry-role" data-i18n="exp.ponsse.role">People, Safety &amp; Culture</p>
             <ul class="entry-list">
-              <li data-i18n="exp.ponsse.b1">Apoyo al área de Recursos Humanos en el desarrollo organizacional de la filial en Uruguay.</li>
-              <li data-i18n="exp.ponsse.b2">Elaboración de un procedimiento para el área, ajustándolo según el feedback del equipo.</li>
-              <li data-i18n="exp.ponsse.b3">Gestión de procesos de onboarding de nuevos trabajadores y orientación sobre trámites internos.</li>
-              <li data-i18n="exp.ponsse.b4">Colaboración con profesionales de Latinoamérica y Europa en un entorno multicultural.</li>
+              <li data-i18n="exp.ponsse.b1">Apoyé el análisis de <strong>indicadores de personas</strong>, entre ellos rotación, ausentismo, horas extra y clima laboral.</li>
+              <li data-i18n="exp.ponsse.b2">Documenté el esquema vigente de <strong>compensación variable</strong> por objetivos y el programa de reconocimiento entre pares.</li>
+              <li data-i18n="exp.ponsse.b3">Elaboré un procedimiento para el área, ajustado con el feedback del equipo, y comparé los marcos laborales de Uruguay y Chile.</li>
+              <li data-i18n="exp.ponsse.b4">Apoyé el onboarding de nuevos trabajadores en un equipo con profesionales de Latinoamérica y Europa.</li>
             </ul>
             <div class="tags">
-              <span class="tag is-key" data-i18n="tag.orgdev">Desarrollo organizacional</span>
+              <span class="tag is-key">People Analytics</span>
+              <span class="tag is-key" data-i18n="tag.varcomp">Compensación variable</span>
+              <span class="tag">eNPS</span>
               <span class="tag" data-i18n="tag.onboarding">Onboarding</span>
               <span class="tag" data-i18n="tag.procedures">Procedimientos</span>
               <span class="tag" data-i18n="tag.multicultural">Equipos multiculturales</span>
@@ -174,9 +303,8 @@
             <p class="entry-role" data-i18n="exp.watts.role">Aseguramiento de calidad</p>
             <ul class="entry-list">
               <li data-i18n="exp.watts.b1">Control de gestión de calidad en los procesos productivos de la planta láctea (Watt's produce la marca Danone en Chile bajo licencia).</li>
-              <li data-i18n="exp.watts.b2">Proyecto Kaizen de <strong>reducción de tiempos de aseo CIP</strong>: análisis de datos de ciclos de limpieza e identificación de tiempos muertos.</li>
+              <li data-i18n="exp.watts.b2">Proyecto Kaizen para <strong>reducir el gasto mensual del lavado CIP</strong>: separé el tiempo muerto de la fuga de material en los registros históricos.</li>
               <li data-i18n="exp.watts.b3">Control y seguimiento de inventario de insumos y materias primas.</li>
-              <li data-i18n="exp.watts.b4">Evaluación de las gestiones operativas, logísticas y de producción de la planta.</li>
             </ul>
             <div class="tags">
               <span class="tag is-key">Kaizen</span>
@@ -195,11 +323,7 @@
       <div class="wrap">
         <div class="section-head reveal">
           <span class="label" id="proj-heading" data-i18n="proj.label">Proyectos</span>
-          <p class="section-lead" data-i18n="proj.lead">
-            Soluciones corporativas en producción y proyectos universitarios aplicados en
-            empresas reales de la Región del Biobío. Cada uno indica las herramientas y la
-            metodología que utilicé.
-          </p>
+          <p class="section-lead" data-i18n="proj.lead">Una selección de mi trabajo en empresas y de proyectos universitarios. Cada caso describe el problema, las herramientas y el método.</p>
         </div>
 
         <div class="tabs" role="tablist" aria-label="Tipo de proyecto">
@@ -211,45 +335,8 @@
         <div class="cards-stack tabpanel" id="panel-corp" role="tabpanel" aria-labelledby="tab-corp">
           <article class="card reveal">
             <div class="card-figure card-figure--diagram">
-              <svg class="card-diagram" viewBox="0 0 300 200" role="img" aria-labelledby="dg-ordenes">
-                <title id="dg-ordenes">Flujo de una solicitud: solicitud, aprobación, número VIM en SAP y cierre como aprobada</title>
-                <path class="dg-line" d="M32 30 V156" />
-                <circle class="dg-node" cx="32" cy="30" r="5" />
-                <circle class="dg-node" cx="32" cy="72" r="5" />
-                <circle class="dg-node" cx="32" cy="114" r="5" />
-                <circle class="dg-node dg-node--active" cx="32" cy="156" r="6.5" />
-                <text class="dg-label" x="52" y="34">Solicitud</text>
-                <text class="dg-label" x="52" y="76">Aprobación</text>
-                <text class="dg-label" x="52" y="118">VIM · SAP</text>
-                <text class="dg-label dg-label--active" x="52" y="160">Aprobada</text>
-                <text class="dg-caption" x="32" y="186">Una sola app, de la solicitud al cierre</text>
-              </svg>
-            </div>
-            <div class="card-head">
-              <h3 data-i18n="proj.ordenes.title">Órdenes de pago y acuerdos comerciales</h3>
-              <span class="card-meta">VIÑA CONCHA Y TORO</span>
-            </div>
-            <div class="card-body">
-              <p data-i18n="proj.ordenes.desc">
-                Solución corporativa para solicitar, aprobar y cerrar órdenes de pago. Recibí la
-                solución heredada y la estabilicé: mapeo completo de variables de entorno y
-                conexiones, reparación de los flujos de aprobación que no activaban, reemplazo de
-                la regla de sociedad por una relación correo–sociedad–rol, y plan de UAT y
-                traspaso a TI con respaldo inmutable.
-              </p>
-              <dl class="card-method">
-                <dt data-i18n="method.tools">Herramientas</dt>
-                <dd>Power Apps (canvas) · Power Automate · SharePoint · SAP VIM</dd>
-                <dt data-i18n="method.method">Metodología</dt>
-                <dd data-i18n="proj.ordenes.method">Estabilización sobre línea base versionada, gobernanza de conexiones con cuenta de servicio, UAT con usuarios del proceso y documento de traspaso.</dd>
-              </dl>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-figure card-figure--diagram">
               <svg class="card-diagram" viewBox="0 0 300 200" role="img" aria-labelledby="dg-induccion">
-                <title id="dg-induccion">Ruta de etapas con el avance de una persona a lo largo del proceso</title>
+                <title id="dg-induccion" data-i18n="onboarding.caption">Avance individual por etapas</title>
                 <text class="dg-caption" x="40" y="52" data-i18n="dg.induccion.top">Avance por persona</text>
                 <path class="dg-line" d="M40 96 H262" />
                 <path class="dg-line dg-line--active" d="M40 96 H154" stroke-width="2.5" />
@@ -264,21 +351,54 @@
               </svg>
             </div>
             <div class="card-head">
-              <h3 data-i18n="proj.induccion.title">Plataforma de seguimiento de inducción</h3>
-              <span class="card-meta" data-i18n="proj.induccion.meta">EN DISEÑO</span>
+              <h3 data-i18n="proj.induccion.title">Tableros de seguimiento de inducción</h3>
+              <span class="card-meta" data-i18n="proj.induccion.meta">GERENCIA DE PERSONAS</span>
             </div>
             <div class="card-body">
-              <p data-i18n="proj.induccion.desc">
-                Estoy diseñando una plataforma de visualización para el proceso de inducción de
-                nuevos ingresos: que cada persona pueda ver en qué etapa va y cuál es su próximo
-                paso, y que el equipo a cargo tenga una vista del grupo completo, sin depender del
-                seguimiento manual.
+              <p data-i18n="proj.induccion.desc">El área de Personas necesitaba dar seguimiento a la inducción. Construí tableros que resumen el avance y ayudan a identificar dónde se necesita apoyo.</p>
+              <dl class="card-method">
+                <dt data-i18n="method.tools">Herramientas</dt>
+                <dd>Power BI · DAX · Power Query · Excel</dd>
+                <dt data-i18n="method.method">Metodología</dt>
+                <dd data-i18n="proj.induccion.method">Levantamiento del proceso con el área, estados y regla de cálculo acordados antes de construir, y un glosario que documenta cada medida.</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-figure card-figure--diagram">
+              <svg class="card-diagram" viewBox="0 0 300 200" role="img" aria-labelledby="dg-ideas">
+                <title id="dg-ideas" data-i18n="idea.caption">Evaluación y seguimiento de una idea</title>
+                <text class="dg-caption" x="36" y="40" data-i18n="dg.ideas.top">De la idea al ahorro medido</text>
+                <path class="dg-line" d="M36 104 H264" />
+                <path class="dg-line dg-line--active" d="M112 96 C100 70 48 70 36 96" />
+                <text class="dg-caption" x="74" y="66" text-anchor="middle" data-i18n="dg.ideas.loop">Revisión</text>
+                <circle class="dg-node" cx="36" cy="104" r="5" />
+                <circle class="dg-node" cx="112" cy="104" r="5" />
+                <circle class="dg-node" cx="188" cy="104" r="5" />
+                <circle class="dg-node dg-node--active" cx="264" cy="104" r="6.5" />
+                <text class="dg-caption" x="36" y="132" text-anchor="middle" data-i18n="dg.ideas.s1">Idea</text>
+                <text class="dg-caption" x="112" y="132" text-anchor="middle" data-i18n="dg.ideas.s2">Rúbrica</text>
+                <text class="dg-caption" x="188" y="132" text-anchor="middle" data-i18n="dg.ideas.s3">Implementa</text>
+                <text class="dg-caption dg-label--active" x="264" y="132" text-anchor="middle" data-i18n="dg.ideas.s4">Ahorro</text>
+                <text class="dg-caption" x="36" y="176" data-i18n="dg.ideas.bottom">Cada cambio de estado avisa solo</text>
+              </svg>
+            </div>
+            <div class="card-head">
+              <h3 data-i18n="proj.ideas.title">App de ideas de mejora</h3>
+              <span class="card-meta" data-i18n="proj.ideas.meta">EXCELENCIA OPERACIONAL</span>
+            </div>
+            <div class="card-body">
+              <p data-i18n="proj.ideas.desc">
+                App para que los colaboradores postulen ideas de mejora y el área las evalúe con una
+                rúbrica. Cada cambio de estado dispara un aviso automático, y cada idea implementada
+                registra su ahorro estimado y real, en horas-hombre y en pesos.
               </p>
               <dl class="card-method">
                 <dt data-i18n="method.tools">Herramientas</dt>
-                <dd>Power BI · Excel</dd>
+                <dd>Power Apps (canvas) · Power Automate</dd>
                 <dt data-i18n="method.method">Metodología</dt>
-                <dd data-i18n="proj.induccion.method">Levantamiento del proceso con el área solicitante y definición de las etapas y el modelo de datos antes de construir.</dd>
+                <dd data-i18n="proj.ideas.method">Rúbrica ponderada para evaluar, avisos automáticos en cada cambio de estado y ahorro valorizado con el costo hora-hombre.</dd>
               </dl>
             </div>
           </article>
@@ -286,8 +406,8 @@
           <article class="card reveal">
             <div class="card-figure card-figure--diagram">
               <svg class="card-diagram" viewBox="0 0 300 200" role="img" aria-labelledby="dg-fondos">
-                <title id="dg-fondos">Pipeline de datos: del Excel de entrada a Office Script, luego Power Query y finalmente Power BI</title>
-                <text class="dg-caption" x="18" y="40">Pipeline mensual, sin doble digitación</text>
+                <title id="dg-fondos" data-i18n="funds.caption">Herramientas de preparación y análisis de datos</title>
+                <text class="dg-caption" x="18" y="40" data-i18n="funds.consolidation">Consolidación de datos</text>
                 <path class="dg-line" d="M62 88 H88 M132 88 H158 M202 88 H228" />
                 <rect class="dg-box" x="18" y="70" width="36" height="36" rx="7" />
                 <rect class="dg-box" x="88" y="70" width="36" height="36" rx="7" />
@@ -299,24 +419,51 @@
                 <text class="dg-caption" x="176" y="128" text-anchor="middle">Power</text>
                 <text class="dg-caption" x="176" y="139" text-anchor="middle">Query</text>
                 <text class="dg-caption dg-label--active" x="246" y="128" text-anchor="middle">Power BI</text>
-                <text class="dg-caption" x="18" y="176">Sin manipulación manual de planillas</text>
+                <text class="dg-caption" x="18" y="176" data-i18n="funds.reporting">Preparación automática de informes</text>
               </svg>
             </div>
             <div class="card-head">
-              <h3 data-i18n="proj.fondos.title">Consolidación de fondos por rendir</h3>
+              <h3 data-i18n="proj.fondos.title">Control de fondos por rendir</h3>
               <span class="card-meta" data-i18n="proj.fondos.meta">CUENTAS POR PAGAR</span>
             </div>
             <div class="card-body">
-              <p data-i18n="proj.fondos.desc">
-                Automatización del consolidado mensual de fondos por rendir y del bloqueo de
-                tarjetas, con una salida de contrato de datos definido hacia Power BI que elimina
-                la manipulación manual de planillas.
-              </p>
+              <p data-i18n="proj.fondos.desc">Integré planillas y automaticé la preparación de listados de control. El equipo puede consultar los resultados en Power BI.</p>
               <dl class="card-method">
                 <dt data-i18n="method.tools">Herramientas</dt>
                 <dd>Office Scripts (TypeScript) · Power Query (M) · Power Automate · Power BI</dd>
                 <dt data-i18n="method.method">Metodología</dt>
                 <dd data-i18n="proj.fondos.method">Especificación del archivo de entrada, contrato de datos versionado entre etapas y medidas definidas antes de construir el tablero.</dd>
+              </dl>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-figure card-figure--diagram">
+              <svg class="card-diagram" viewBox="0 0 300 200" role="img" aria-labelledby="dg-ordenes">
+                <title id="dg-ordenes" data-i18n="order.caption">Ejemplo de seguimiento de una solicitud</title>
+                <path class="dg-line" d="M32 30 V156" />
+                <circle class="dg-node" cx="32" cy="30" r="5" />
+                <circle class="dg-node" cx="32" cy="72" r="5" />
+                <circle class="dg-node" cx="32" cy="114" r="5" />
+                <circle class="dg-node dg-node--active" cx="32" cy="156" r="6.5" />
+                <text class="dg-label" x="52" y="34" data-i18n="order.request">Solicitud</text>
+                <text class="dg-label" x="52" y="76" data-i18n="order.approval">Aprobación</text>
+                <text class="dg-label" x="52" y="118">SAP</text>
+                <text class="dg-label dg-label--active" x="52" y="160" data-i18n="order.approved">Aprobada</text>
+                <text class="dg-caption" x="32" y="186" data-i18n="order.tracking">Seguimiento de solicitudes</text>
+              </svg>
+            </div>
+            <div class="card-head">
+              <h3 data-i18n="proj.ordenes.title">Órdenes de pago y acuerdos comerciales</h3>
+              <span class="card-meta">VIÑA CONCHA Y TORO</span>
+            </div>
+            <div class="card-body">
+              <p data-i18n="proj.ordenes.desc">Estabilicé una aplicación de aprobación integrada con SAP y documenté su funcionamiento para el equipo de TI.</p>
+              <dl class="card-method">
+                <dt data-i18n="method.tools">Herramientas</dt>
+                <dd>Power Apps (canvas) · Power Automate · SharePoint · SAP</dd>
+                <dt data-i18n="method.method">Metodología</dt>
+                <dd data-i18n="proj.ordenes.method">Pruebas con usuarios, documentación funcional y preparación del traspaso a TI.</dd>
               </dl>
             </div>
           </article>
@@ -333,13 +480,7 @@
               <span class="card-meta" data-i18n="proj.smartyard.meta">INNOVACIÓN EN PRODUCTOS Y SERVICIOS</span>
             </div>
             <div class="card-body">
-              <p data-i18n="proj.smartyard.desc">
-                Propuesta de innovación para el patio de contenedores de San Vicente Terminal
-                Internacional: inteligencia que ordena el patio para atacar ~2.000 remanejos
-                mensuales (≈ US$200.000/año en movimientos falsos). Levantamos el dolor en terreno
-                con el jefe de logística de patio, mapeamos el proceso y diseñamos un prototipo de
-                dashboard de planificación. Fue destacado por el propio jefe de logística.
-              </p>
+              <p data-i18n="proj.smartyard.desc">Estudiamos la planificación del patio de contenedores de San Vicente Terminal Internacional. A partir de visitas y entrevistas, diseñamos un prototipo de tablero para ayudar a reducir movimientos innecesarios.</p>
               <dl class="card-method">
                 <dt data-i18n="method.tools">Herramientas</dt>
                 <dd data-i18n="proj.smartyard.tools">Excel avanzado · Análisis de memorias anuales SVTI 2021–2025 · Prototipo de dashboard</dd>
@@ -355,13 +496,7 @@
               <span class="card-meta">ARAUCO S.A. · GESTIÓN LEAN</span>
             </div>
             <div class="card-body">
-              <p data-i18n="proj.arauco.desc">
-                Proyecto de mejora sobre la recepción de camiones con rollizos en Arauco S.A.
-                Medimos 445 camiones: 35:53 min de permanencia promedio contra un estándar interno
-                de 33:00, con el 68% del exceso concentrado en el turno de tarde por la cola de una
-                única grúa. Cuantificamos cuatro mudas, levantamos el VSM del estado actual y
-                propusimos las contramedidas en formato A3.
-              </p>
+              <p data-i18n="proj.arauco.desc">Analizamos los tiempos de atención de camiones en Arauco. Mapeamos el flujo, identificamos esperas y propusimos mejoras en un informe A3.</p>
               <dl class="card-method">
                 <dt data-i18n="method.tools">Herramientas</dt>
                 <dd data-i18n="proj.arauco.tools">Value Stream Map · Diagrama de Ishikawa (6M) · Cinco porqués · A3 · Excel</dd>
@@ -397,11 +532,7 @@
               <span class="card-meta" data-i18n="proj.brew.meta">GESTIÓN DE APROVISIONAMIENTO</span>
             </div>
             <div class="card-body">
-              <p data-i18n="proj.brew.desc">
-                Política de inventario y compras para una distribuidora de café: pronóstico de
-                demanda con Holt-Winters (MAPE 2,63%), lote económico de pedido, stock de seguridad
-                bajo incertidumbre y la conexión entre decisiones de inventario y transporte.
-              </p>
+              <p data-i18n="proj.brew.desc">Comparamos pronósticos de demanda para una distribuidora de café y usamos el modelo seleccionado para calcular el lote de compra y el stock de seguridad.</p>
               <dl class="card-method">
                 <dt data-i18n="method.tools">Herramientas</dt>
                 <dd data-i18n="proj.brew.tools">Excel avanzado · Holt-Winters · EOQ</dd>
@@ -466,7 +597,7 @@
             <h3><span data-i18n="edu.ici.title">Ingeniería Civil Industrial</span> <span class="at">· UCSC</span></h3>
             <p class="entry-role">Universidad Católica de la Santísima Concepción</p>
             <ul class="entry-list">
-              <li data-i18n="edu.ici.b1">Formación en gestión de operaciones, evaluación de proyectos, gestión de aprovisionamiento, Lean e innovación en productos y servicios.</li>
+              <li data-i18n="edu.ici.b1">Formación en gestión de operaciones, evaluación de proyectos, gestión de aprovisionamiento, Lean, innovación y gestión de personas (Proyecto Integrador de RR.HH. y Negocios).</li>
               <li data-i18n="edu.ici.b2">Proyectos aplicados en empresas reales de la Región del Biobío: Arauco S.A., San Vicente Terminal Internacional y distribución.</li>
               <li data-i18n="edu.ici.b3">Memoria de título en desarrollo en la Gerencia de Excelencia Operacional de Viña Concha y Toro.</li>
             </ul>
@@ -516,13 +647,35 @@
               <p data-i18n="cert.pbi.desc">
                 Curso de Power BI en la Universidad Católica de la Santísima Concepción: modelado
                 de datos, medidas y construcción de tableros. La base que después apliqué al
-                tablero de seguimiento de inducción en Viña Concha y Toro.
+                los tableros de seguimiento de inducción en Viña Concha y Toro.
               </p>
               <div class="tags">
                 <span class="tag is-key">Power BI</span>
                 <span class="tag" data-i18n="tag.datamodel">Modelado de datos</span>
                 <span class="tag" data-i18n="tag.dashboards">Tableros</span>
                 <span class="tag">DAX</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-head">
+              <h3 data-i18n="cert.ai.title">Certificaciones en IA <span class="issuer">· OpenAI · Anthropic</span></h3>
+              <span class="card-meta">2026</span>
+            </div>
+            <div class="card-body">
+              <p data-i18n="cert.ai.desc">
+                AI Foundations y AI Leadership (OpenAI); Claude 101 y Claude Code 101 (Anthropic).
+                Cómo trabajar con modelos de lenguaje: prompting, flujos y agentes, desarrollo
+                asistido por IA y uso responsable de datos. Son la base de la capacitación de IA
+                que dicté en la gerencia.
+              </p>
+              <div class="tags">
+                <span class="tag is-key">OpenAI</span>
+                <span class="tag is-key">Anthropic</span>
+                <span class="tag" data-i18n="tag.prompts">Diseño de prompts</span>
+                <span class="tag" data-i18n="tag.aiworkflows">Flujos con IA</span>
+                <span class="tag" data-i18n="tag.responsibleai">IA responsable</span>
               </div>
             </div>
           </article>
@@ -536,7 +689,7 @@
               <p data-i18n="cert.sap.desc">
                 Introducción a los procesos de negocio claves de las organizaciones con SAP:
                 navegación del sistema y módulos de gestión aplicados a abastecimiento y finanzas.
-                Conocimiento que uso hoy en la integración con SAP VIM.
+                Conocimiento que uso hoy en la integración con SAP.
               </p>
               <div class="tags">
                 <span class="tag is-key">SAP ERP</span>
@@ -560,25 +713,6 @@
                 <span class="tag is-key" data-i18n="tag.innovation">Innovación</span>
                 <span class="tag" data-i18n="tag.valueprop">Propuesta de valor</span>
                 <span class="tag" data-i18n="tag.fieldwork">Validación en terreno</span>
-              </div>
-            </div>
-          </article>
-
-          <article class="card reveal">
-            <div class="card-head">
-              <h3>Claude 101 <span class="issuer">· Anthropic</span></h3>
-            </div>
-            <div class="card-body">
-              <p data-i18n="cert.claude.desc">
-                Curso introductorio de Anthropic sobre Claude: capacidades y familia de modelos,
-                técnicas de prompting y aplicación en flujos de trabajo cotidianos y
-                profesionales. Es la base de la charla de IA aplicada que dicté en el área.
-              </p>
-              <div class="tags">
-                <span class="tag is-key">Claude</span>
-                <span class="tag" data-i18n="tag.prompts">Diseño de prompts</span>
-                <span class="tag" data-i18n="tag.aiworkflows">Flujos con IA</span>
-                <span class="tag" data-i18n="tag.responsibleai">IA responsable</span>
               </div>
             </div>
           </article>
@@ -614,32 +748,46 @@
           <div class="stack-panel reveal">
             <span class="label">Power Platform</span>
             <div class="tags">
+              <span class="tag is-key">Power BI</span>
               <span class="tag is-key">Power Apps</span>
               <span class="tag is-key">Power Automate</span>
-              <span class="tag is-key">Power BI</span>
+              <span class="tag">Dataverse</span>
               <span class="tag">SharePoint</span>
               <span class="tag">Copilot Studio</span>
               <span class="tag">DAX</span>
-              <span class="tag">RLS</span>
+              <span class="tag" data-i18n="tag.rls">Seguridad por fila</span>
             </div>
           </div>
           <div class="stack-panel reveal">
-            <span class="label" data-i18n="stack.data">Análisis de datos</span>
+            <span class="label" data-i18n="stack.data">Datos y análisis</span>
             <div class="tags">
               <span class="tag is-key" data-i18n="tag.excel">Excel avanzado</span>
               <span class="tag is-key">Power Query (M)</span>
+              <span class="tag">Python</span>
               <span class="tag">Office Scripts</span>
               <span class="tag">SQL</span>
               <span class="tag">Holt-Winters</span>
             </div>
           </div>
           <div class="stack-panel reveal">
-            <span class="label" data-i18n="stack.erp">Gestión y ERP</span>
+            <span class="label">People Analytics</span>
             <div class="tags">
-              <span class="tag is-key">SAP ERP · VIM</span>
-              <span class="tag">Microsoft 365</span>
-              <span class="tag">VAN / TIR</span>
-              <span class="tag">EOQ</span>
+              <span class="tag is-key" data-i18n="tag.turnover">Rotación</span>
+              <span class="tag is-key" data-i18n="tag.absence">Ausentismo</span>
+              <span class="tag" data-i18n="tag.overtime">Horas extra</span>
+              <span class="tag">eNPS</span>
+              <span class="tag" data-i18n="tag.varcomp">Compensación variable</span>
+              <span class="tag" data-i18n="tag.hhcost">Costo hora-hombre</span>
+            </div>
+          </div>
+          <div class="stack-panel reveal">
+            <span class="label" data-i18n="stack.web">Web y modelado 3D</span>
+            <div class="tags">
+              <span class="tag is-key">three.js</span>
+              <span class="tag" data-i18n="tag.layout">Modelos de layout</span>
+              <span class="tag">SVG</span>
+              <span class="tag">HTML · CSS</span>
+              <span class="tag" data-i18n="tag.aidev">Desarrollo asistido por IA</span>
             </div>
           </div>
           <div class="stack-panel reveal">
@@ -648,27 +796,21 @@
               <span class="tag is-key" data-i18n="tag.agents">Agentes corporativos</span>
               <span class="tag">Claude Code</span>
               <span class="tag" data-i18n="tag.prompts">Diseño de prompts</span>
+              <span class="tag" data-i18n="tag.queries">Análisis de consultas</span>
               <span class="tag" data-i18n="tag.training">Capacitación interna</span>
             </div>
           </div>
           <div class="stack-panel reveal">
-            <span class="label" data-i18n="stack.lean">Mejora continua</span>
+            <span class="label" data-i18n="stack.lean">Mejora continua y ERP</span>
             <div class="tags">
               <span class="tag is-key">Kaizen</span>
               <span class="tag is-key">DMAIC</span>
-              <span class="tag">VSM</span>
-              <span class="tag">Ishikawa</span>
               <span class="tag">A3</span>
+              <span class="tag">VSM</span>
               <span class="tag" data-i18n="tag.asis">Mapeo AS-IS</span>
-            </div>
-          </div>
-          <div class="stack-panel reveal">
-            <span class="label" data-i18n="stack.gov">Gobernanza</span>
-            <div class="tags">
-              <span class="tag">UAT</span>
+              <span class="tag">SAP ERP</span>
               <span class="tag" data-i18n="tag.handover">Traspaso a TI</span>
-              <span class="tag" data-i18n="tag.svcaccount">Cuenta de servicio</span>
-              <span class="tag" data-i18n="tag.kpi">Definición de KPIs</span>
+              <span class="tag">VAN / TIR</span>
             </div>
           </div>
         </div>
@@ -685,17 +827,19 @@
           <div class="about-text prose">
             <p data-i18n="about.p1">
               Soy estudiante de último año de <strong>Ingeniería Civil Industrial</strong> en la
-              Universidad Católica de la Santísima Concepción. Hoy desarrollo mi práctica y memoria
-              de título en la Gerencia de Excelencia Operacional de Viña Concha y Toro, donde
-              construyo soluciones low-code que reemplazan trabajo manual.
+              Universidad Católica de la Santísima Concepción. Hoy hago mi práctica y memoria de
+              título en la Gerencia de Excelencia Operacional de Viña Concha y Toro, donde construyo
+              tableros en Power BI, apps en Power Apps y automatizaciones con Power Automate e IA,
+              también para la Gerencia de Personas.
             </p>
             <p data-i18n="about.p2">
               Trabajo con una regla simple: la mejor automatización no acelera el paso, lo elimina.
               Y toda solución debe nacer con un dueño, un indicador y una forma de medirse sola.
             </p>
             <p class="about-note" data-i18n="about.p3">
-              Me interesa desarrollar mi carrera en entornos corporativos de alta exigencia,
-              aportando una mirada analítica para la mejora de procesos y la toma de decisiones.
+              Quiero desarrollar mi carrera en People Analytics, compensaciones y excelencia
+              operacional: llevar los datos de las personas y de los procesos a decisiones que se
+              puedan medir.
             </p>
           </div>
           <img class="about-photo" src="img/sebastian.webp" alt="Sebastián Saavedra" width="800" height="1066" loading="lazy" decoding="async" />
@@ -742,8 +886,8 @@
         <div class="section-head reveal">
           <span class="label" id="contact-heading" data-i18n="contact.label">Contacto</span>
           <p class="section-lead" data-i18n="contact.lead">
-            Busco oportunidades en excelencia operacional, mejora de procesos y automatización.
-            Si mi perfil calza con tu equipo, escríbeme.
+            Busco oportunidades en People Analytics, excelencia operacional y automatización con
+            datos. Si mi perfil calza con tu equipo, escríbeme.
           </p>
         </div>
         <div class="contact-list reveal">
@@ -785,7 +929,8 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=6" defer></script>
-  <script src="js/main.js?v=6" defer></script>
+  <script src="js/i18n.js?v=7" defer></script>
+  <script src="js/main.js?v=7" defer></script>
+  <script type="module" src="js/demos/index.js?v=7"></script>
 </body>
 </html>

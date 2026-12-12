@@ -5,7 +5,19 @@
 // es seguro y permite conservar el <strong> dentro de las viñetas.
 
 const EN = {
+  "funds.caption": "Data preparation and analysis tools",
+  "funds.reporting": "Automated reporting",
+  "funds.consolidation": "Data consolidation",
+  "onboarding.caption": "Individual progress by stage",
+  "order.tracking": "Request tracking",
+  "order.approved": "Approved",
+  "order.approval": "Approval",
+  "order.request": "Request",
+  "idea.caption": "Idea assessment and tracking",
+  "order.caption": "Example of request tracking",
   skip: "Skip to content",
+  "nav.demos":
+    "Demos",
 
   "nav.exp": "Experience",
   "nav.projects": "Projects",
@@ -14,11 +26,13 @@ const EN = {
   "nav.stack": "Stack",
   "nav.contact": "Contact",
 
-  "hero.role": "Industrial Engineer",
+  "hero.role":
+    "Industrial Engineering · final year",
   "hero.tagline":
-    "I turn manual processes into solutions that measure themselves. I care about understanding why each step exists before automating it.",
+    "I build Power BI dashboards, Power Apps apps, AI-assisted automations and 3D models for layout decisions. Before automating a step, I find out why it exists.",
   "hero.cta": "Get in touch",
-  "hero.cta2": "See projects",
+  "hero.ctaDemos":
+    "See demos",
   "hero.status": "Thesis student at Viña Concha y Toro",
   "hero.note": "The best automation doesn't speed up the step — it removes it.",
   "hero.basedIn": "Based in",
@@ -26,8 +40,72 @@ const EN = {
   "hero.langs": "Languages",
   "lang.es": "Spanish · Native",
   "lang.en": "English · B2",
+  "index.dash":
+    "Dashboards",
+  "index.dashDesc":
+    "People Analytics · Power BI",
+  "index.app":
+    "Apps",
+  "index.appDesc":
+    "Power Apps · Power Automate",
+  "index.model":
+    "3D models",
+  "index.modelDesc":
+    "Interactive office · three.js",
 
   "marquee.label": "Where I've worked and studied",
+  "demos.label":
+    "Interactive demos",
+  "demos.lead":
+    "I built these three exercises for my portfolio using fictional data and rules. You can try them in your browser.",
+  "demo.loading":
+    "Loading the interactive demo…",
+  "demo.look":
+    "What to look at",
+  "spec.work":
+    "At work",
+  "spec.here":
+    "Here",
+  "spec.data":
+    "Data",
+  "spec.fictional":
+    "Fictional",
+  "demo1.title":
+    "People Analytics dashboard",
+  "demo1.dek":
+    "Explore workforce metrics in the executive summary. Filter by team or period, review onboarding details and see how the measures are calculated in DAX.",
+  "demo1.here":
+    "SVG and JavaScript, no libraries",
+  "demo1.n1":
+    "Filter by an area: the rest turns grey and the line compares it with the company total.",
+  "demo1.n2":
+    "On “Onboarding”, the rule that flags who needs follow-up is written next to the table, not hidden inside a measure.",
+  "demo1.n3":
+    "Every chart has a table view and works with the keyboard: the same data, accessible and copyable.",
+  "demo2.title":
+    "Improvement ideas app",
+  "demo2.dek":
+    "Submit an idea, assess it with a sample rubric and track its progress. Each screen includes a Power Fx formula or a Power Automate flow illustrating that step. Notifications are simulated.",
+  "demo2.here":
+    "JavaScript, no libraries",
+  "demo2.n1":
+    "Submit the empty form: validation explains what's missing, field by field.",
+  "demo2.n2":
+    "Adjust the criteria and see when the score allows the idea to be approved.",
+  "demo2.n3":
+    "Savings are recorded twice: the estimate on approval and the actual figure after implementation, in labour hours and in pesos.",
+  "demo3.title":
+    "An office in 3D",
+  "demo3.dek":
+    "I designed a fictional office to compare two seating plans. What changes when teams that collaborate frequently sit closer together?",
+  "demo3.here":
+    "three.js (WebGL)",
+  "demo3.n1":
+    "Switch between layouts A and B to compare where each team sits.",
+  "demo3.n2":
+    "Rotate the model to explore the space or use the floor plan to compare distances.",
+  "demo3.n3":
+    "The weighted mean distance gives more weight to journeys between teams that interact more often.",
 
   "exp.label": "Experience",
   present: "present",
@@ -35,48 +113,49 @@ const EN = {
   "exp.cyt.title": "Internship &amp; Degree Thesis",
   "exp.cyt.role": "Operational Excellence &amp; Corporate Processes Division",
   "exp.cyt.b1":
-    "Automation of manual processes with the <strong>Power Platform</strong> ecosystem (Power Apps, Power Automate, Power BI and SharePoint), measuring the impact in labour hours freed up.",
+    "I built <strong>Power BI onboarding dashboards</strong> for the People team. We agreed on how to measure progress, and I documented the metrics.",
   "exp.cyt.b2":
-    "Functional and technical owner of a corporate <strong>payment orders and commercial agreements</strong> solution: app stabilisation, repair of the approval flows, connection governance through a service account, and handover to IT with backup, evidence and a UAT plan.",
+    "Designed and built an <strong>improvement-ideas app</strong> with Power Apps and Power Automate: submission, rubric-based review, automatic notifications, and estimated and actual savings in labour hours and pesos.",
   "exp.cyt.b3":
-    "Design of a <strong>Power BI visualisation platform</strong> to track the onboarding of new hires, with its own data model and per-user access control.",
+    "I analysed queries to an <strong>AI assistant</strong> to identify recurring topics and usage trends.",
   "exp.cyt.b4":
-    "AS-IS process mapping, requirements specification and phased proposals, defining the process owner, the SLA and the indicators from the design stage.",
+    "I automated spreadsheet consolidation and <strong>financial control reporting</strong> with Power Query, Power Automate and Power BI.",
   "exp.cyt.b5":
-    "<strong>Internal training on applied AI</strong>: I prepared and delivered a talk for the team on responsible use, handling of corporate data, and the difference between assistants and agents.",
+    "I proposed a <strong>Power BI reporting template</strong>, stabilised an approval app integrated with SAP and developed an operational reporting app using Dataverse.",
+  "exp.cyt.b6":
+    "I led a <strong>hands-on generative AI session</strong> on responsible use of corporate data.",
 
   "exp.ponsse.title": "Human Resources Internship",
   "exp.ponsse.role": "People, Safety &amp; Culture",
   "exp.ponsse.b1":
-    "Support to the Human Resources area in the organisational development of the Uruguayan subsidiary.",
+    "I helped analyse <strong>workforce metrics</strong> including turnover, absence, overtime and employee sentiment.",
   "exp.ponsse.b2":
-    "Drafted a procedure for the area, adjusting it based on team feedback.",
+    "I documented the existing objectives-based <strong>variable pay</strong> scheme and peer recognition programme.",
   "exp.ponsse.b3":
-    "Managed onboarding processes for new employees and guidance on internal procedures.",
+    "Drafted a procedure for the area, refined with the team's feedback, and compared the labour frameworks of Uruguay and Chile.",
   "exp.ponsse.b4":
-    "Collaboration with professionals from Latin America and Europe in a multicultural environment.",
+    "Supported the onboarding of new employees in a team with professionals from Latin America and Europe.",
 
   "exp.watts.title": "Industrial Processes Internship",
   "exp.watts.role": "Quality assurance",
   "exp.watts.b1":
     "Quality management control across the dairy plant's production processes (Watt's produces the Danone brand in Chile under licence).",
   "exp.watts.b2":
-    "Kaizen project on <strong>reducing CIP cleaning times</strong>: analysis of cleaning-cycle data and identification of idle time.",
+    "Kaizen project to <strong>cut the monthly cost of CIP cleaning</strong>: I separated idle time from material losses in the historical records.",
   "exp.watts.b3": "Control and tracking of supplies and raw materials inventory.",
-  "exp.watts.b4":
-    "Assessment of the plant's operational, logistics and production management.",
 
-  "tag.orgdev": "Organisational development",
   "tag.onboarding": "Onboarding",
   "tag.procedures": "Procedures",
   "tag.multicultural": "Multicultural teams",
+  "tag.varcomp":
+    "Variable compensation",
   "tag.quality": "Quality management",
   "tag.dataanalysis": "Data analysis",
   "tag.inventory": "Inventory",
 
   "proj.label": "Projects",
   "proj.lead":
-    "Corporate solutions in production and university projects applied at real companies in the Biobío Region. Each one states the tools and the methodology I used.",
+    "Selected work from my internships and university projects. Each case describes the problem, tools and method.",
   "proj.tab1": "Corporate",
   "proj.tab2": "Academic",
 
@@ -85,34 +164,59 @@ const EN = {
   "dg.stage2": "Stage 2",
   "dg.stage3": "Stage 3",
   "dg.stage4": "Stage 4",
+  "dg.ideas.top":
+    "From idea to measured savings",
+  "dg.ideas.loop":
+    "Review",
+  "dg.ideas.s1":
+    "Idea",
+  "dg.ideas.s2":
+    "Rubric",
+  "dg.ideas.s3":
+    "Build",
+  "dg.ideas.s4":
+    "Savings",
+  "dg.ideas.bottom":
+    "Every status change sends its own notice",
 
   "method.tools": "Tools",
   "method.method": "Methodology",
 
   "proj.ordenes.title": "Payment orders and commercial agreements",
   "proj.ordenes.desc":
-    "Corporate solution to request, approve and close payment orders. I inherited the solution and stabilised it: full mapping of environment variables and connections, repair of the approval flows that never triggered, replacement of the company rule with an email–company–role relationship, and a UAT and IT handover plan with an immutable backup.",
+    "I stabilised an approval app integrated with SAP and documented how it works for the IT team.",
   "proj.ordenes.method":
-    "Stabilisation over a versioned baseline, connection governance through a service account, UAT with process users, and a handover document.",
+    "User testing, functional documentation and preparation for handover to IT.",
 
 
-  "proj.induccion.title": "Onboarding tracking platform",
-  "proj.induccion.meta": "IN DESIGN",
+  "proj.induccion.title":
+    "Onboarding tracking dashboards",
+  "proj.induccion.meta":
+    "PEOPLE DIVISION",
   "proj.induccion.desc":
-    "I'm designing a visualisation platform for the onboarding process of new hires: so each person can see which stage they are at and what comes next, and the team in charge gets a view of the whole group without relying on manual tracking.",
+    "The People team needed to track onboarding. I built dashboards that summarise progress and help identify where support is needed.",
   "proj.induccion.method":
-    "Process mapping with the requesting area, and definition of the stages and the data model before building.",
+    "Process mapping with the area, statuses and calculation rule agreed before building, and a glossary that documents every measure.",
+  "proj.ideas.title":
+    "Improvement ideas app",
+  "proj.ideas.meta":
+    "OPERATIONAL EXCELLENCE",
+  "proj.ideas.desc":
+    "An app where employees submit improvement ideas and the area reviews them with a rubric. Every status change triggers an automatic notification, and every implemented idea records its estimated and actual savings, in labour hours and in pesos.",
+  "proj.ideas.method":
+    "A weighted rubric for review, automatic notifications on every status change, and savings valued at the labour-hour cost.",
 
-  "proj.fondos.title": "Expense fund consolidation",
+  "proj.fondos.title":
+    "Expense fund control",
   "proj.fondos.meta": "ACCOUNTS PAYABLE",
   "proj.fondos.desc":
-    "Automation of the monthly consolidation of expense funds and card blocking, with a defined data-contract output to Power BI that removes manual spreadsheet handling.",
+    "I combined spreadsheet data and automated the preparation of control reports. The team can review the results in Power BI.",
   "proj.fondos.method":
     "Input file specification, versioned data contract between stages, and measures defined before building the dashboard.",
 
   "proj.smartyard.meta": "INNOVATION IN PRODUCTS AND SERVICES",
   "proj.smartyard.desc":
-    "Innovation proposal for the container yard at San Vicente Terminal Internacional: intelligence that orders the yard to attack ~2,000 monthly re-handles (≈ US$200,000/year in false moves). We captured the pain on site with the yard logistics manager, mapped the process and designed a planning dashboard prototype. It was singled out by the logistics manager himself.",
+    "We studied container yard planning at San Vicente Terminal Internacional. Site visits and interviews informed a dashboard prototype designed to help reduce unnecessary moves.",
   "proj.smartyard.tools":
     "Advanced Excel · Analysis of SVTI annual reports 2021–2025 · Dashboard prototype",
   "proj.smartyard.method":
@@ -120,7 +224,7 @@ const EN = {
 
   "proj.arauco.title": "Reducing truck turnaround time",
   "proj.arauco.desc":
-    "Improvement project on the reception of logging trucks at Arauco S.A. We measured 445 trucks: 35:53 min average dwell time against an internal standard of 33:00, with 68% of the excess concentrated in the afternoon shift due to the queue for a single crane. We quantified four types of waste, mapped the current-state VSM and proposed countermeasures in A3 format.",
+    "We analysed truck turnaround times at Arauco. We mapped the process, identified delays and proposed improvements in an A3 report.",
   "proj.arauco.tools":
     "Value Stream Map · Ishikawa diagram (6M) · Five whys · A3 · Excel",
   "proj.arauco.method":
@@ -137,7 +241,7 @@ const EN = {
   "proj.brew.title": "BrewMaster — Procurement policy",
   "proj.brew.meta": "PROCUREMENT MANAGEMENT",
   "proj.brew.desc":
-    "Inventory and purchasing policy for a coffee distributor: demand forecasting with Holt-Winters (MAPE 2.63%), economic order quantity, safety stock under uncertainty, and the link between inventory and transport decisions.",
+    "We compared demand forecasts for a coffee distributor and used the selected model to calculate order quantities and safety stock.",
   "proj.brew.tools": "Advanced Excel · Holt-Winters · EOQ",
   "proj.brew.method":
     "Forecast method selection by fit error, economic order quantity calculation, and safety stock sizing by service level.",
@@ -159,9 +263,9 @@ const EN = {
     "Kaizen: process observation on the plant floor, analysis of historical washing data, and an improvement proposal with deliverables for the quality area.",
 
   "edu.label": "Education",
-  "edu.ici.title": "BEng in Industrial Engineering",
+  "edu.ici.title": "Industrial Engineering (final year)",
   "edu.ici.b1":
-    "Training in operations management, project appraisal, procurement management, Lean, and innovation in products and services.",
+    "Training in operations management, project appraisal, procurement management, Lean, innovation and people management (HR and Business Capstone Project).",
   "edu.ici.b2":
     "Projects applied at real companies in the Biobío Region: Arauco S.A., San Vicente Terminal Internacional and distribution.",
   "edu.ici.b3":
@@ -183,16 +287,18 @@ const EN = {
     "Courses completed at UCSC whose credentials are being issued by the university, plus verifiable external certifications.",
   "cert.pbi.title": 'Power BI Fundamentals <span class="issuer">· UCSC</span>',
   "cert.pbi.desc":
-    "Power BI course at Universidad Católica de la Santísima Concepción: data modelling, measures and dashboard building. The foundation I later applied to the onboarding tracking dashboard at Viña Concha y Toro.",
+    "Power BI course at Universidad Católica de la Santísima Concepción: data modelling, measures and dashboard building. The foundation I later applied to the onboarding tracking dashboards at Viña Concha y Toro.",
+  "cert.ai.title":
+    'AI certifications <span class="issuer">· OpenAI · Anthropic</span>',
+  "cert.ai.desc":
+    "AI Foundations and AI Leadership (OpenAI); Claude 101 and Claude Code 101 (Anthropic). How to work with language models: prompting, workflows and agents, AI-assisted development and responsible use of data. They underpin the AI training I delivered to the division.",
   "cert.sap.title": 'Business processes with SAP <span class="issuer">· UCSC</span>',
   "cert.sap.desc":
-    "Introduction to key organisational business processes with SAP: system navigation and management modules applied to procurement and finance. Knowledge I use today in the SAP VIM integration.",
+    "Introduction to key organisational business processes with SAP: system navigation and management modules applied to procurement and finance. Knowledge I use today in the SAP integration.",
   "cert.innov.title":
     'Innovation in Products and Services <span class="issuer">· UCSC</span>',
   "cert.innov.desc":
     "Innovation course taken with the SmartYard project for San Vicente Terminal Internacional, in the LTTS × MEDLOG challenge: on-site research, value proposition and a pitch to the port's counterpart.",
-  "cert.claude.desc":
-    "Anthropic's introductory course on Claude: capabilities and model family, prompting techniques, and how to apply it across everyday and professional workflows. It's the basis of the applied-AI talk I delivered to my team.",
   "cert.eng.title": 'English — Level B2 <span class="issuer">· EF SET</span>',
   "cert.eng.desc":
     "EF SET exam with a B2 result under the Common European Framework of Reference. Working level in multicultural environments, applied during the internship at Ponsse Uruguay with teams from Latin America and Europe.",
@@ -206,11 +312,13 @@ const EN = {
   "tag.responsibleai": "Responsible AI",
 
   "stack.label": "Stack",
-  "stack.data": "Data analysis",
-  "stack.erp": "Management & ERP",
+  "stack.data":
+    "Data &amp; analysis",
   "stack.ai": "Applied AI",
-  "stack.lean": "Continuous improvement",
-  "stack.gov": "Governance",
+  "stack.web":
+    "Web &amp; 3D modelling",
+  "stack.lean":
+    "Continuous improvement &amp; ERP",
 
   "tag.excel": "Advanced Excel",
   "tag.agents": "Corporate agents",
@@ -218,16 +326,30 @@ const EN = {
   "tag.training": "Internal training",
   "tag.asis": "AS-IS mapping",
   "tag.handover": "Handover to IT",
-  "tag.svcaccount": "Service account",
-  "tag.kpi": "KPI definition",
+  "tag.rls":
+    "Row-level security",
+  "tag.turnover":
+    "Turnover",
+  "tag.absence":
+    "Absenteeism",
+  "tag.overtime":
+    "Overtime",
+  "tag.hhcost":
+    "Labour-hour cost",
+  "tag.layout":
+    "Layout models",
+  "tag.aidev":
+    "AI-assisted development",
+  "tag.queries":
+    "Query analysis",
 
   "about.label": "About me",
   "about.p1":
-    "I'm a final-year <strong>Industrial Engineering</strong> student at Universidad Católica de la Santísima Concepción. I'm currently doing my internship and degree thesis at the Operational Excellence Division of Viña Concha y Toro, building low-code solutions that replace manual work.",
+    "I'm a final-year <strong>Industrial Engineering</strong> student at Universidad Católica de la Santísima Concepción. I'm doing my internship and degree thesis at the Operational Excellence Division of Viña Concha y Toro, where I build Power BI dashboards, Power Apps apps and automations with Power Automate and AI, including for the People division.",
   "about.p2":
     "I work by a simple rule: the best automation doesn't speed up the step, it removes it. And every solution should be born with an owner, an indicator and a way to measure itself.",
   "about.p3":
-    "I'm looking to build my career in demanding corporate environments, bringing an analytical view to process improvement and decision-making.",
+    "I want to build my career in People Analytics, compensation and operational excellence: turning people and process data into decisions that can be measured.",
 
   "ref.label": "What people say",
   "ref.lead": "Extracts from the formal evaluations by my internship supervisors.",
@@ -240,7 +362,7 @@ const EN = {
 
   "contact.label": "Contact",
   "contact.lead":
-    "I'm looking for opportunities in operational excellence, process improvement and automation. If my profile fits your team, get in touch.",
+    "I'm looking for opportunities in People Analytics, operational excellence and data-driven automation. If my profile fits your team, get in touch.",
   "contact.email": "The most direct way.",
   "contact.linkedin": "Career history and updates.",
   "contact.phoneKey": "phone",
@@ -254,6 +376,8 @@ const nodes = [...document.querySelectorAll("[data-i18n]")];
 
 // El HTML nace en español: se guarda como fuente antes de tocar nada.
 const ES = new Map(nodes.map((el) => [el, el.innerHTML]));
+
+const TITLE = { es: document.title, en: "Sebastián Saavedra — Industrial Engineering" };
 
 const setLang = (lang, { persist = true } = {}) => {
   const useEnglish = lang === "en";
@@ -269,10 +393,14 @@ const setLang = (lang, { persist = true } = {}) => {
   });
 
   document.documentElement.lang = useEnglish ? "en" : "es";
+  document.title = useEnglish ? TITLE.en : TITLE.es;
 
   document.querySelectorAll(".lang-switch button").forEach((btn) => {
     btn.setAttribute("aria-pressed", String(btn.dataset.lang === lang));
   });
+
+  // Las demos (js/demos/) arman su propio DOM y se redibujan con este aviso.
+  document.dispatchEvent(new CustomEvent("langchange", { detail: { lang } }));
 
   if (persist) {
     try {

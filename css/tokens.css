@@ -30,9 +30,28 @@
   --color-blue: oklch(75% 0.1 240);
   --color-blue-soft: oklch(75% 0.1 240 / 0.12);
 
-  /* Typography — dos familias, según el presupuesto de fuentes */
+  /* Datos (demos): paleta categórica validada en modo oscuro contra
+     #101317 y #16181d; los colores de estado van siempre con ícono y texto. */
+  --viz-ink: #efefef;
+  --viz-ink-2: #9c9c9c;
+  --viz-grid: #303030;
+  --viz-axis: #474747;
+  --viz-series-1: #338ced;
+  --viz-series-2: #e76624;
+  --viz-muted: #474747;
+  --viz-good: #0aac23;
+  --viz-good-text: #53c556;
+  --viz-warning: #fbb315;
+  --viz-serious: #f18a59;
+  --viz-neutral: #5c6470;
+  --viz-surface: #16181d;
+  --viz-tip: #1f2329;
+
+  /* Typography — dos familias, según el presupuesto de fuentes. Las demos
+     usan la sans del sistema: imitan software, no la página editorial. */
   --font-serif: "Newsreader", "Iowan Old Style", Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
   /* Escala: la prosa serif pide algo más de cuerpo que una sans */
   --text-2xs: 0.6875rem;

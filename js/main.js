@@ -44,7 +44,8 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
 }
 
 /* ---------- Pestañas de proyectos ---------- */
-const tabs = [...document.querySelectorAll('[role="tab"]')];
+// Solo las pestañas de proyectos: el tablero de demos trae las suyas.
+const tabs = [...document.querySelectorAll('.tabs [role="tab"]')];
 
 const selectTab = (tab) => {
   tabs.forEach((t) => {
